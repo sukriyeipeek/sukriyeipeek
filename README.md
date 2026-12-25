@@ -55,11 +55,11 @@
 
 <div align="center">
 
-  <img src="https://github-readme-stats.shion.dev/api?username=sukriyeipeek&theme=dark&hide_border=false&include_all_commits=true&count_private=true" alt="GitHub Stats" />
-  <br/><br/>
+  <!-- Temporarily hidden: stats provider returned 502. <img src="https://github-readme-stats.shion.dev/api?username=sukriyeipeek&theme=dark&hide_border=false&include_all_commits=true&count_private=true" alt="GitHub Stats" />
+  <br/><br/> -->
   <img src="https://streak-stats.demolab.com/?user=sukriyeipeek&theme=dark&hide_border=false" alt="GitHub Streak" />
-  <br/><br/>
-  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=sukriyeipeek&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact" alt="Top Languages" />
+  <!-- Temporarily hidden: stats provider returned 502. <br/><br/>
+  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=sukriyeipeek&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact" alt="Top Languages" /> -->
 
 </div>
 
